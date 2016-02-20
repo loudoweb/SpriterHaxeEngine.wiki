@@ -32,7 +32,7 @@ There are already some libraries to start using SpriterHaxeEngine for your game 
 
 To implement a new rendering target, you have to create a Library that inherits _AbstractLibrary_. The only mandatory method to override is _addGraphic_. This method is called when a Spriter is updated. One Spriter can call one or many times this method because a Spriter can contain many images.
 
-The _compute_ method shouldn't be overrided. But Tilelayer is currently overriding this method because it uses the center of the sprite for the coordinates and not the top left.
+The _compute_ method shouldn't be overrided. But TilelayerLibrary is currently overriding this method because it uses the center of the sprite for the coordinates and not the top left.
 
 _SpriterEngine_ clears the Library first, then updates all Spriters and renders the Library. Overriding clear and render method is not mandatory. For example, you can render in addGraphic directly and you can also clear and render outside the Library if you think it will more efficient in your game engine. But don't forget to comment the rendering process in your Library. Also, you can still override clear and render but you can forbid SpriterEngine to use it.
 
