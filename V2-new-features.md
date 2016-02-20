@@ -8,5 +8,5 @@
 
 ### Bug fixes and improvements
 1. The scml is no longer cloned for each Spriter(less allocations). All current state data of the animation is moved from the scml to the Spriter. (TODO / in progress)
-1. less allocations by reusing static objects (SpatialInfo and TimelineKey)
+1. less allocations by reusing static instances (SpatialInfo and TimelineKey)
 1. fix sub entities time
