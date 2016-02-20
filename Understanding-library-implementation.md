@@ -30,7 +30,7 @@ There are already some libraries to start using SpriterHaxeEngine for your game 
 
 ### Implement a new rendering target
 
-To implement a new rendering target, you have to create a Library that inherits _AbstractLibrary_. The only mandatory method to override is _addGraphic_. This method is called when a Spriter is updated. One Spriter can call one or many times this method because a Spriter can contains many images.
+To implement a new rendering target, you have to create a Library that inherits _AbstractLibrary_. The only mandatory method to override is _addGraphic_. This method is called when a Spriter is updated. One Spriter can call one or many times this method because a Spriter can contain many images.
 
 The _compute_ method shouldn't be overrided. But Tilelayer is currently overriding this method because it uses the center of the sprite for the coordinates and not the top left.
 
