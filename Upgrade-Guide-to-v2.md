@@ -4,7 +4,7 @@
 **v1**   
 `
 engine.addEntity('entityName', x,  y);   
-engine.getEntity('entityName');   
+engine.getEntity('entityName');    
 `
 **v2**  
 `
