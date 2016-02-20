@@ -28,12 +28,8 @@
 **v2**   
 `function myCallback(s:Spriter):Void   `
 
-`{  `
-
-`//now you can get the current entity name and animation name within your Spriter instance.   `
-
-`s.currentEntityName   `
-
-`s.currentAnimationName   `
-
-`}  ` 
+    {
+    //now you can get the current entity name and animation name within your Spriter instance.
+    s.currentEntityName
+    s.currentAnimationName
+    }
