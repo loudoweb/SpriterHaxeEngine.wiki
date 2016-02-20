@@ -51,10 +51,10 @@ Example :
     spriters = SpriterEngine(..., lib, ..., false);
     function update()
     {
-    lib.clear();
+    lib.clear();//usually called in spriters.update()
     spriters.update();
     otherGraphics.update();
-    lib.render();//render Spriters and other graphics in one drawCall
+    lib.render();//render Spriters and other graphics in one drawCall //usually called in spriters.update()
     }
 
 
