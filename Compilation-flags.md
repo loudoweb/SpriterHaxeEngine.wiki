@@ -14,14 +14,14 @@ This feature allows dynamic charMap so you don't need to set in Spriter Pro soft
 Add some traces to your app to help debug
 
 ### SPRITER_NO_TAG
-in progress
+remove all variables and methods that use tags
 ### SPRITER_NO_VAR
-in progress
+remove all variables and methods that use variables
 ### SPRITER_NO_EVENT
-in progress
+remove all variables and methods that use events
 ### SPRITER_NO_SOUND
-in progress
+remove all variables and methods that use sounds
 ### SPRITER_NO_POINT
-in progress
+remove all variables and methods that use points
 ### SPRITER_NO_BOX
-in progress
+remove all variables and methods that use boxes
