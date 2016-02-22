@@ -12,3 +12,16 @@ This feature allows dynamic charMap so you don't need to set in Spriter Pro soft
 ### SPRITER_DEBUG
 
 Add some traces to your app to help debug
+
+### SPRITER_NO_TAG
+in progress
+### SPRITER_NO_VAR
+in progress
+### SPRITER_NO_EVENT
+in progress
+### SPRITER_NO_SOUND
+in progress
+### SPRITER_NO_POINT
+in progress
+### SPRITER_NO_BOX
+in progress
