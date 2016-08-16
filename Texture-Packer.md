@@ -1,6 +1,8 @@
 dependency: 
+
 `haxelib install openfl`
-`haxelib install tilelayer` for openfl 3 | 'haxelib install openfl-atlas' for openfl >= 4.0.2
+
+`haxelib install tilelayer` for openfl 3  |  `haxelib install openfl-atlas` for openfl >= 4.0.2
 
 You can use many different atlases. SpriterHaxeEngine generates Tilesheet from:
 
