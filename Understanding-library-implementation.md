@@ -17,6 +17,7 @@ There are already some libraries to start using SpriterHaxeEngine for your game 
 
 | Library          | State      | Note                           | Targets                   | Best for | Performance |
 | ----------------:|:----------:| ------------------------------:| -------------------------:|---------:|------------:|
+| TilemapLibrary   | need openfl 4.0.4 fix | Use Tilemap         | openfl | cpp   | many Tile allocations but then use a cache to reuse them. Can clamp the cache if needed to free some memory if needed
 | SpriterLibrary   | working    |  Use Bitmaps with addchild     | openfl | flash | many Bitmap allocations
 | BitmapLibrary    | working    |   Use only one Bitmap with copypixels() | openfl | flash | some BitmapData allocations when no rotation and no scale
 | TilelayerLibrary | working    |    Use haxelib Tilelayer (drawTile()) | openfl | cpp, html5, mobile | many TileSprite allocations
