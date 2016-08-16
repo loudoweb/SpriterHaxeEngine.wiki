@@ -1,12 +1,12 @@
 ### What is a Library
 
 A Library allows to use Spriter with your game engine. It has some methods to:
-* [find an image in your framework](https://github.com/sh-dave/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L38)
-* [compute coordinates and other data](https://github.com/sh-dave/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L54)
-* [request/prepare a rendering for an image](https://github.com/sh-dave/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L49)
-* [render a frame](https://github.com/sh-dave/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L113)
-* [clear a frame](https://github.com/sh-dave/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L44)
-* [destroy the library itself and its data](https://github.com/sh-dave/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L118)
+* [find an image in your framework](https://github.com/loudoweb/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L38)
+* [compute coordinates and other data](https://github.com/loudoweb/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L54)
+* [request/prepare a rendering for an image](https://github.com/loudoweb/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L49)
+* [render a frame](https://github.com/loudoweb/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L113)
+* [clear a frame](https://github.com/loudoweb/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L44)
+* [destroy the library itself and its data](https://github.com/loudoweb/SpriterHaxeEngine/blob/dev/spriter/library/AbstractLibrary.hx#L118)
 
 You have to set a reference to the library your are using in the SpriterEngine or directly in the Spriter (if your are not using SpriterEngine).
 
